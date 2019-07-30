@@ -16,14 +16,14 @@ The project utalizes several Cocoa Pods: AFNetworking and CorePlot, which have b
 ## Below are some application screen shots:  
   
 **Home screen, a tableview of hives user manages.**    
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1981.PNG" height="600" />  
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1981.PNG" height="400" />  
    
 **Hive overview screen**  
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1983.PNG" height="600" />
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1983.PNG" height="400" />
   
 **Data Collection screen w/ custom rating input**   
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1984.PNG" height="600" />  
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1984.PNG" height="400" />  
   
 **Plotting screen for viewing Hive trends over time**  
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1982.PNG" Width="600" />  
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1982.PNG" Width="400" />  
 
