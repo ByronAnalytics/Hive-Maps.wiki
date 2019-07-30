@@ -1,4 +1,3 @@
-# Hive-Maps
 iOS application targeting iOS 7+ provides tool for bee keeper to monitor bee hive health and productivity. 
 
 In 2015, I met up with a local bee keeper in San Diego County. He worked with local home owners to humanely trap and re-queen agressive
