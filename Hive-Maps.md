@@ -14,16 +14,12 @@ This project is functional for a single bee keeper, however, implimentation of a
 The project utalizes several Cocoa Pods: AFNetworking and CorePlot, which have been updated to run in XCode 9. 
   
 ## Below are some application screen shots:  
-  
-**Home screen, a tableview of hives user manages.**    
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1981.PNG" height="400" />  
-   
-**Hive overview screen**  
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1983.PNG" height="400" />
-  
-**Data Collection screen w/ custom rating input**   
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1984.PNG" height="400" />  
-  
-**Plotting screen for viewing Hive trends over time**  
-<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1982.PNG" Width="400" />  
+
+Home screen - Hive list  | **Hive overview screen**    
+:-----:|-----
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1981.PNG" height="400" />|<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1983.PNG" height="400" />
+
+Data Collection screen w/ custom rating input | Plotting screen for viewing Hive trends over time
+:-----:|-----
+<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1984.PNG" height="400" />|<img src="https://github.com/ByronAnalytics/Hive-Maps/blob/Plotting/IMG_1982.PNG" Width="400" />
 
